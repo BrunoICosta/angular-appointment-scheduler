@@ -6,7 +6,7 @@
   "today": "Today",
   "tomorrow": "Tomorrow",
   "noUpcoming": "No upcoming appointments",
-  "noUpcomingHint": "Your next appointments will show up here.",
+  "noUpcomingHint": "Your next appointments will show up here",
   "teamToday": "Team today",
   "appointmentsToday": "{{count}} today",
   "stats": {

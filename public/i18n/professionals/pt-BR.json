@@ -1,6 +1,6 @@
 {
   "title": "Profissionais",
-  "subtitle": "Equipe, especialidades e horários de atendimento.",
+  "subtitle": "Equipe, especialidades e horários de atendimento",
   "new": "Novo profissional",
   "newTitle": "Novo profissional",
   "editTitle": "Editar profissional",
@@ -17,10 +17,10 @@
     "workingHours": "Horário de atendimento"
   },
   "empty": "Nenhum profissional cadastrado",
-  "emptyHint": "Cadastre a equipe para liberar a agenda.",
-  "created": "Profissional {{name}} cadastrado.",
-  "updated": "Profissional {{name}} atualizado.",
-  "deleted": "Profissional {{name}} excluído.",
+  "emptyHint": "Cadastre a equipe para liberar a agenda",
+  "created": "Profissional {{name}} cadastrado",
+  "updated": "Profissional {{name}} atualizado",
+  "deleted": "Profissional {{name}} excluído",
   "deleteTitle": "Excluir profissional",
   "deleteMessage": "Tem certeza que deseja excluir {{name}}?",
   "deleteWithAppointments": "Tem certeza que deseja excluir {{name}}? Os {{count}} agendamentos deste profissional também serão removidos.",

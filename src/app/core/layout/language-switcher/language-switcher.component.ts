@@ -35,7 +35,7 @@ import { LanguageService } from '../../i18n/language.service';
       gap: 2px;
       padding: 2px;
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 10px;
       background: var(--surface-2);
     }
 
@@ -46,7 +46,7 @@ import { LanguageService } from '../../i18n/language.service';
       height: 40px;
       padding: 0;
       border: 0;
-      border-radius: 9px;
+      border-radius: 8px;
       background: transparent;
       cursor: pointer;
       transition:
@@ -58,18 +58,13 @@ import { LanguageService } from '../../i18n/language.service';
         filter: grayscale(0.7);
         transition:
           opacity var(--transition),
-          filter var(--transition),
-          transform var(--transition);
+          filter var(--transition);
       }
 
       &:hover app-flag,
       &:focus-visible app-flag {
         opacity: 1;
         filter: none;
-      }
-
-      &:hover app-flag {
-        transform: scale(1.06);
       }
 
       /* Active state is shown by the ring and surface, not only by color. */

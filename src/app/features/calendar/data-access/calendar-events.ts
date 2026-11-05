@@ -8,7 +8,7 @@ export interface CalendarLookups {
   readonly services: ReadonlyMap<string, Service>;
 }
 
-/** Converts appointments into FullCalendar events, painted with the professional's color. */
+/** Converts appointments into FullCalendar events, marked with the professional's color. */
 export function toCalendarEvents(
   appointments: readonly Appointment[],
   lookups: CalendarLookups,
@@ -24,9 +24,10 @@ export function toCalendarEvents(
       title: [client?.name, service?.name].filter(Boolean).join(' · '),
       start: appointment.start,
       end: appointment.end,
-      backgroundColor: color,
+      // Tinted body, full-color stripe (border) and dot: the professional's pen on paper.
+      backgroundColor: `color-mix(in srgb, ${color} 16%, var(--surface))`,
       borderColor: color,
-      textColor: '#ffffff',
+      textColor: 'var(--text)',
       // Completed and cancelled appointments stay visible as history but are locked.
       editable: appointment.status === 'scheduled',
       classNames: [`fc-event--${appointment.status}`],

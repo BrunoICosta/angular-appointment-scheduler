@@ -14,12 +14,12 @@
     "notes": "Observações"
   },
   "empty": "Nenhum cliente cadastrado",
-  "emptyHint": "Cadastre seu primeiro cliente para começar a agendar.",
+  "emptyHint": "Cadastre seu primeiro cliente para começar a agendar",
   "noResults": "Nenhum cliente encontrado",
-  "noResultsHint": "Tente buscar por outro termo.",
-  "created": "Cliente {{name}} cadastrado.",
-  "updated": "Cliente {{name}} atualizado.",
-  "deleted": "Cliente {{name}} excluído.",
+  "noResultsHint": "Tente buscar por outro termo",
+  "created": "Cliente {{name}} cadastrado",
+  "updated": "Cliente {{name}} atualizado",
+  "deleted": "Cliente {{name}} excluído",
   "deleteTitle": "Excluir cliente",
   "deleteMessage": "Tem certeza que deseja excluir {{name}}?",
   "deleteWithAppointments": "Tem certeza que deseja excluir {{name}}? Os {{count}} agendamentos deste cliente também serão removidos."

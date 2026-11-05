@@ -25,7 +25,7 @@ describe('toCalendarEvents', () => {
       jasmine.objectContaining({
         id: 'a-scheduled',
         title: 'Mariana Costa · Corte feminino',
-        backgroundColor: '#e11d48',
+        borderColor: '#e11d48',
         editable: true,
         classNames: ['fc-event--scheduled'],
       }),

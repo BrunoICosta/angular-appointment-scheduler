@@ -6,7 +6,7 @@
   "selectClient": "Selecione o cliente",
   "selectService": "Selecione o serviço",
   "checkingAvailability": "Verificando disponibilidade…",
-  "slotAvailable": "Horário disponível.",
+  "slotAvailable": "Horário disponível",
   "fields": {
     "professional": "Profissional",
     "client": "Cliente",
@@ -22,9 +22,9 @@
     "completed": "Concluído",
     "cancelled": "Cancelado"
   },
-  "created": "Agendamento de {{name}} criado.",
-  "updated": "Agendamento de {{name}} atualizado.",
-  "deleted": "Agendamento excluído.",
+  "created": "Agendamento de {{name}} criado",
+  "updated": "Agendamento de {{name}} atualizado",
+  "deleted": "Agendamento excluído",
   "deleteTitle": "Excluir agendamento",
   "deleteMessage": "Tem certeza que deseja excluir este agendamento? Para manter o histórico, prefira marcá-lo como cancelado."
 }

@@ -15,8 +15,8 @@
     "search": "Buscar",
     "actions": "Ações",
     "optional": "opcional",
-    "saved": "Alterações salvas.",
-    "deleted": "Registro excluído.",
+    "saved": "Alterações salvas",
+    "deleted": "Registro excluído",
     "appointments": "Agendamentos",
     "minutes": "{{minutes}} min",
     "dayOff": "Folga",
@@ -37,7 +37,7 @@
     "resetDemo": "Restaurar dados de demonstração",
     "resetDemoMessage": "Todos os profissionais, clientes, serviços e agendamentos voltarão aos dados de exemplo. Suas alterações serão perdidas.",
     "resetDemoConfirm": "Restaurar",
-    "resetDemoDone": "Dados de demonstração restaurados."
+    "resetDemoDone": "Dados de demonstração restaurados"
   },
   "validation": {
     "required": "Campo obrigatório.",

@@ -6,7 +6,7 @@
   "selectClient": "Select a client",
   "selectService": "Select a service",
   "checkingAvailability": "Checking availability…",
-  "slotAvailable": "This time is available.",
+  "slotAvailable": "This time is available",
   "fields": {
     "professional": "Professional",
     "client": "Client",
@@ -22,9 +22,9 @@
     "completed": "Completed",
     "cancelled": "Cancelled"
   },
-  "created": "Appointment for {{name}} created.",
-  "updated": "Appointment for {{name}} updated.",
-  "deleted": "Appointment deleted.",
+  "created": "Appointment for {{name}} created",
+  "updated": "Appointment for {{name}} updated",
+  "deleted": "Appointment deleted",
   "deleteTitle": "Delete appointment",
   "deleteMessage": "Are you sure you want to delete this appointment? To keep the history, consider marking it as cancelled instead."
 }

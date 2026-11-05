@@ -15,8 +15,8 @@
     "search": "Search",
     "actions": "Actions",
     "optional": "optional",
-    "saved": "Changes saved.",
-    "deleted": "Record deleted.",
+    "saved": "Changes saved",
+    "deleted": "Record deleted",
     "appointments": "Appointments",
     "minutes": "{{minutes}} min",
     "dayOff": "Off",
@@ -37,7 +37,7 @@
     "resetDemo": "Restore demo data",
     "resetDemoMessage": "All professionals, clients, services and appointments will go back to the sample data. Your changes will be lost.",
     "resetDemoConfirm": "Restore",
-    "resetDemoDone": "Demo data restored."
+    "resetDemoDone": "Demo data restored"
   },
   "validation": {
     "required": "This field is required.",

@@ -1,6 +1,6 @@
 {
   "title": "Professionals",
-  "subtitle": "Team, specialties and working hours.",
+  "subtitle": "Team, specialties and working hours",
   "new": "New professional",
   "newTitle": "New professional",
   "editTitle": "Edit professional",
@@ -17,10 +17,10 @@
     "workingHours": "Working hours"
   },
   "empty": "No professionals yet",
-  "emptyHint": "Add your team to open the schedule.",
-  "created": "Professional {{name}} added.",
-  "updated": "Professional {{name}} updated.",
-  "deleted": "Professional {{name}} deleted.",
+  "emptyHint": "Add your team to open the schedule",
+  "created": "Professional {{name}} added",
+  "updated": "Professional {{name}} updated",
+  "deleted": "Professional {{name}} deleted",
   "deleteTitle": "Delete professional",
   "deleteMessage": "Are you sure you want to delete {{name}}?",
   "deleteWithAppointments": "Are you sure you want to delete {{name}}? Their {{count}} appointments will also be removed.",

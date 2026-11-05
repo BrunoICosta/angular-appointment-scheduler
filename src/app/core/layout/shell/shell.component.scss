@@ -16,7 +16,7 @@ $desktop: 960px;
 .brand {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   color: var(--text);
   text-decoration: none;
   border-radius: var(--radius-sm);
@@ -26,18 +26,22 @@ $desktop: 960px;
   display: grid;
   place-items: center;
   flex: none;
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  background: linear-gradient(135deg, var(--primary), #db2777);
-  color: #fff;
-  font-weight: 800;
-  font-size: 1.1rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-weight: 600;
+  font-size: 1rem;
 }
 
 .brand__text {
   display: grid;
-  line-height: 1.2;
+  line-height: 1.25;
+
+  strong {
+    font-weight: 600;
+  }
 
   small {
     color: var(--text-muted);
@@ -62,7 +66,7 @@ $desktop: 960px;
     flex-direction: column;
     gap: 24px;
     height: 100dvh;
-    padding: 20px 14px;
+    padding: 20px 12px;
     border-top: 0;
     border-right: 1px solid var(--border);
   }
@@ -70,7 +74,7 @@ $desktop: 960px;
 
 .nav__brand {
   display: none;
-  padding: 4px 6px;
+  padding: 4px 8px;
 
   @media (min-width: $desktop) {
     display: flex;
@@ -90,7 +94,7 @@ $desktop: 960px;
 
   @media (min-width: $desktop) {
     flex-direction: column;
-    gap: 4px;
+    gap: 2px;
     height: auto;
   }
 }
@@ -103,8 +107,8 @@ $desktop: 960px;
   gap: 4px;
   height: 100%;
   color: var(--text-muted);
-  font-size: 0.7rem;
-  font-weight: 600;
+  font-size: 0.6875rem;
+  font-weight: 500;
   text-decoration: none;
   border-radius: var(--radius-sm);
   transition:
@@ -123,15 +127,22 @@ $desktop: 960px;
     flex-direction: row;
     justify-content: flex-start;
     gap: 12px;
-    padding: 10px 12px;
-    font-size: 0.925rem;
+    min-height: 36px;
+    padding: 0 12px;
+    font-size: 0.875rem;
+
+    app-icon {
+      width: 18px;
+      height: 18px;
+    }
 
     &:hover {
       background: var(--surface-2);
     }
 
     &.is-active {
-      background: var(--primary-soft);
+      background: var(--surface-2);
+      box-shadow: inset 0 0 0 1px var(--border);
     }
   }
 }
@@ -167,23 +178,23 @@ $desktop: 960px;
   }
 
   .brand__logo {
-    width: 30px;
-    height: 30px;
-    font-size: 0.95rem;
+    width: 28px;
+    height: 28px;
+    font-size: 0.875rem;
   }
 }
 
 .topbar__actions {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 
 .shell__main {
-  padding: 20px 16px calc(var(--bottom-nav-height) + 28px);
+  padding: 20px 16px calc(var(--bottom-nav-height) + 32px);
   outline: none;
 
   @media (min-width: $desktop) {
-    padding: 28px 32px 40px;
+    padding: 32px 32px 48px;
   }
 }

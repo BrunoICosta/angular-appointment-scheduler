@@ -1,7 +1,7 @@
 .stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
-  gap: 12px;
+  gap: 16px;
 }
 
 .dashboard-grid {
@@ -19,17 +19,15 @@
 }
 
 .upcoming__day {
-  padding: 12px 8px 6px;
+  padding: 16px 8px 8px;
   color: var(--text-muted);
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  font-weight: 500;
 }
 
 .upcoming__list {
   display: grid;
-  gap: 6px;
+  gap: 8px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -39,11 +37,11 @@
   display: grid;
   grid-template-columns: 72px minmax(0, 1fr) auto;
   align-items: center;
-  gap: 4px 14px;
+  gap: 4px 16px;
   width: 100%;
-  padding: 10px 12px;
+  padding: 12px;
   border: 1px solid var(--border);
-  border-left: 4px solid var(--accent);
+  border-left: var(--stripe) solid var(--accent);
   border-radius: var(--radius-sm);
   background: var(--surface);
   text-align: left;
@@ -54,6 +52,10 @@
 
   &:hover {
     background: var(--surface-2);
+  }
+
+  &:active {
+    transform: scale(0.99);
   }
 
   @media (min-width: 640px) {
@@ -87,7 +89,7 @@
   align-items: center;
   gap: 8px;
   color: var(--text-muted);
-  font-size: 0.85rem;
+  font-size: 0.8125rem;
 
   @media (min-width: 640px) {
     display: inline-flex;
@@ -95,7 +97,7 @@
 }
 
 .upcoming__price {
-  font-weight: 700;
+  font-weight: 500;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -110,7 +112,7 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 10px 20px;
+  padding: 12px 20px;
 
   & + & {
     border-top: 1px solid var(--border);

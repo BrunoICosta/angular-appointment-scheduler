@@ -17,30 +17,14 @@
   </header>
 
   <div class="stats">
+    <app-stat-card [label]="'dashboard.stats.today' | transloco" [value]="todayCount()" />
+    <app-stat-card [label]="'dashboard.stats.week' | transloco" [value]="weekCount()" />
     <app-stat-card
-      icon="calendar"
-      [label]="'dashboard.stats.today' | transloco"
-      [value]="todayCount()"
-    />
-    <app-stat-card
-      icon="clock"
-      style="--stat-accent: #0d9488"
-      [label]="'dashboard.stats.week' | transloco"
-      [value]="weekCount()"
-    />
-    <app-stat-card
-      icon="wallet"
-      style="--stat-accent: #16a34a"
       [label]="'dashboard.stats.revenue' | transloco"
       [value]="weekRevenue() | localeCurrency"
       [hint]="'dashboard.stats.revenueHint' | transloco"
     />
-    <app-stat-card
-      icon="users"
-      style="--stat-accent: #db2777"
-      [label]="'dashboard.stats.clients' | transloco"
-      [value]="clientCount()"
-    />
+    <app-stat-card [label]="'dashboard.stats.clients' | transloco" [value]="clientCount()" />
   </div>
 
   <div class="dashboard-grid">
